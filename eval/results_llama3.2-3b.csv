@@ -1,0 +1,38 @@
+﻿question,out_of_scope,expected_source,retrieval_hit,keyword_hit,keyword_coverage,keywords_matched,seconds,answer,manual_correct
+What percentage of manufacturers are concerned about supply chain disruption over the next 12 months?,False,Supply Technologies,True,True,1.0,82,54.6,"[5] (Source: Supply Technologies - The State of Supply Chain 2026.pdf, p.6)
+82% of manufacturers are concerned about supply chain disruption over the next 12 months.",
+"According to the Supply Technologies report, what strategies can manufacturers use to build resilience?",False,Supply Technologies,True,True,1.0,"inventory, diversif",35.9,"According to the Supply Technologies report, manufacturers can build resilience through a combination of operational and strategic initiatives, including:
+
+1. Increasing inventory levels [3]
+2. Diversifying supplier networks [4]
+3. Expanding regional sourcing [4]
+4. Investing in better forecasting and supply chain visibility [4]
+
+These strategies aim to provide protection against immediate effects of disruption, but the report also highlights the importance of building adaptability to navigate changing circumstances.",
+"According to the Supply Technologies report, why can switching to an alternative supplier take a long time after a disruption?",False,Supply Technologies,True,False,0.5,testing,31.2,"According to the report, switching to an alternative supplier can take a long time after a disruption because it requires ""technical evaluation, product testing, quality validation and customer approval"" [1]. This process takes time, and it's not something manufacturers want to start when production is already at risk.",
+How does the Supply Technologies report describe supply chain disruption for most manufacturers?,False,Supply Technologies,True,True,1.0,permanent,25.1,"According to the report, supply chain disruption is no longer treated as an occasional crisis, but has become a permanent feature of the operating environment for most manufacturers.",
+What is the focus of the WTW Global Supply Chain Risk Report 2025?,False,WTW,True,True,1.0,insur,27.5,"The focus of the WTW Global Supply Chain Risk Report 2025 is on navigating supply chain risks and insurability, with a emphasis on identifying and addressing the underlying factors that contribute to supply chain risks, such as data security issues, materials shortages, geopolitical issues, and financial constraints.",
+"According to the BCG report, what are the key priorities for the future of procurement?",False,BCG,True,False,0.0,,49.3,"According to the BCG report, the key priorities for the future of procurement are:
+
+1. Enhancing profit margins: Rising cost of goods and services, price fluctuations, and necessity to secure budgets for company's transformation.
+2. Reducing operational risks: Rising uncertainty and risks in global supply chains drive procurement teams to enhance real-time visibility and implement effective agile risk mitigation strategies.
+3. Complying with sustainability goals: Major moves toward decarbonization.
+
+These priorities are mentioned in the context of the BCG report ""Executive Perspectives Future of Procurement with AI"" (p. 3-4).",
+"According to the Deloitte 2025 Global Chief Procurement Officer survey, what are CPOs' top priorities?",False,Deloitte,True,True,1.0,"alternative supply, visibility, 74",43.9,"The top priorities for CPOs, according to the Deloitte 2025 Global Chief Procurement Officer survey, are:
+
+1. Protecting enterprise performance in today's volatile world (74% of respondents)
+2. Finding alternative supply (64% of respondents)
+3. Enhancing supplier performance (61% of respondents)
+4. Enabling greater visibility into the supply chain (61% of respondents)
+5. Supplier information sharing and collaboration (61% of respondents)
+
+These priorities are mentioned in the context of the survey's results, which highlight the importance of effective risk mitigation strategies for CPOs in today's complex business environment.",
+"According to the WTO Global Trade Outlook, what is the forecast for world merchandise trade volume growth?",False,World Trade Organization,True,True,1.0,"1.9, 2.6",35.6,"According to the WTO Global Trade Outlook, the forecast for world merchandise trade volume growth is as follows:
+
+* In 2026, the growth would drop from 4.6% in 2025 to 1.9%.
+* In 2027, the growth would pick up to 2.6%.
+
+[1], [3]",
+What is the capital of France?,True,,,True,,could not find,46.9,I could not find this in the provided documents.,
+What was Tesla's total revenue in 2025?,True,,,True,,could not find,26.6,I could not find this in the provided documents.,
