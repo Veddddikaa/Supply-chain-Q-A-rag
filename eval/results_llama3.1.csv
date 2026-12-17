@@ -1,0 +1,37 @@
+﻿question,out_of_scope,expected_source,retrieval_hit,keyword_hit,keyword_coverage,keywords_matched,seconds,answer,manual_correct
+What percentage of manufacturers are concerned about supply chain disruption over the next 12 months?,False,Supply Technologies,True,True,1.0,82,81.1,"According to [5], 82% of manufacturers are concerned about supply chain disruption over the next 12 months.",
+"According to the Supply Technologies report, what strategies can manufacturers use to build resilience?",False,Supply Technologies,True,True,1.0,"inventory, diversif",81.2,"According to the report [3, p.3], manufacturers can build resilience by:
+
+* Understanding where risk exists
+* Strengthening supplier relationships
+* Improving visibility
+* Creating options before they are needed
+* Carrying the right inventory
+* Improving forecasting
+
+Additionally, the report [4, p.12] suggests that manufacturers can also use operational and strategic initiatives such as:
+
+* Increasing inventory levels
+* Diversifying supplier networks
+* Expanding regional sourcing
+* Investing in better forecasting and supply chain visibility.",
+"According to the Supply Technologies report, why can switching to an alternative supplier take a long time after a disruption?",False,Supply Technologies,True,False,0.0,,70.3,"According to [2], switching to an alternative supplier can take a long time after a disruption because it requires establishing the capability of the alternative supplier to deliver the required product, quality, and capacity when needed. This takes time, technical knowledge, and strong supplier relationships [2].",
+How does the Supply Technologies report describe supply chain disruption for most manufacturers?,False,Supply Technologies,True,True,1.0,permanent,59.0,"Supply chain disruption is no longer treated as an occasional crisis, but has become a permanent feature of the operating environment for most manufacturers [2].",
+What is the focus of the WTW Global Supply Chain Risk Report 2025?,False,WTW,True,True,1.0,insur,57.8,The focus of the WTW Global Supply Chain Risk Report 2025 is navigating supply chain risks and insurability [1].,
+"According to the BCG report, what are the key priorities for the future of procurement?",False,BCG,True,False,0.0,,93.7,"According to the BCG report [1], the key trends shaping procurement are:
+
+1. Enhancing profit margins: Rising cost of goods and services, price fluctuations, and necessity to secure budgets for company's transformation.
+2. Reducing operational risks: Rising uncertainty and risks in global supply chains.
+3. Complying with sustainability goals: Major moves toward decarbonization.
+
+Additionally, the report [2] highlights the value potential of AI-enabled procurement, which includes achieving competitive advantage, resilience, and long-term profitability.",
+"According to the Deloitte 2025 Global Chief Procurement Officer survey, what are CPOs' top priorities?",False,Deloitte,True,False,0.67,"alternative supply, 74",103.2,"According to the Deloitte 2025 Global Chief Procurement Officer survey [1, 3], CPOs' top priorities are:
+
+1. Finding alternative supply (74% identified this as an effective mitigation strategy)
+2. Enhancing supplier information sharing and collaboration (61% prioritized this)
+3. Protecting enterprise performance in today's volatile world (no specific percentage mentioned, but it is mentioned as a key challenge)
+
+Note: The survey also mentions that 64% of respondents focused on enhancing supplier information sharing and collaboration, but this is not a direct answer to the question.",
+"According to the WTO Global Trade Outlook, what is the forecast for world merchandise trade volume growth?",False,World Trade Organization,True,True,1.0,"1.9, 2.6",75.2,"According to the WTO Global Trade Outlook, the forecast for world merchandise trade volume growth is 1.9% in 2026 and 2.6% in 2027 [3].",
+What is the capital of France?,True,,,True,,could not find,110.3,I could not find this in the provided documents.,
+What was Tesla's total revenue in 2025?,True,,,True,,could not find,64.9,I could not find this in the provided documents.,

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What percentage of manufacturers are concerned about supply chain disruption over the next 12 months?",
+    "expected_source": "Supply Technologies",
+    "expected_keywords": ["82"]
+  },
+  {
+    "question": "According to the Supply Technologies report, what strategies can manufacturers use to build resilience?",
+    "expected_source": "Supply Technologies",
+    "expected_keywords": ["inventory", "diversif"]
+  },
+  {
+    "question": "According to the Supply Technologies report, why can switching to an alternative supplier take a long time after a disruption?",
+    "expected_source": "Supply Technologies",
+    "expected_keywords": ["testing", "qualif"]
+  },
+  {
+    "question": "How does the Supply Technologies report describe supply chain disruption for most manufacturers?",
+    "expected_source": "Supply Technologies",
+    "expected_keywords": ["permanent"]
+  },
+  {
+    "question": "What is the focus of the WTW Global Supply Chain Risk Report 2025?",
+    "expected_source": "WTW",
+    "expected_keywords": ["insur"]
+  },
+  {
+    "question": "According to the BCG report, what are the key priorities for the future of procurement?",
+    "expected_source": "BCG",
+    "expected_keywords": ["maturity", "upskill", "technology", "supplier"]
+  },
+  {
+    "question": "According to the Deloitte 2025 Global Chief Procurement Officer survey, what are CPOs' top priorities?",
+    "expected_source": "Deloitte",
+    "expected_keywords": ["alternative supply", "visibility", "74"]
+  },
+  {
+    "question": "According to the WTO Global Trade Outlook, what is the forecast for world merchandise trade volume growth?",
+    "expected_source": "World Trade Organization",
+    "expected_keywords": ["1.9", "2.6"]
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected_source": null,
+    "expected_keywords": ["could not find", "not in", "no information"]
+  },
+  {
+    "question": "What was Tesla's total revenue in 2025?",
+    "expected_source": null,
+    "expected_keywords": ["could not find", "not in", "no information"]
+  }
+]
